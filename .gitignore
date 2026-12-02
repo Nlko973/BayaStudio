@@ -1,0 +1,26 @@
+# Local user data and model weights
+/.venv/
+/venv/
+/models/
+/workspace/
+/cache/
+/outputs/
+/output/
+/.env
+/.env.*
+*.pt
+*.pth
+*.onnx
+*.onnx.json
+*.wav
+*.mp3
+*.mp4
+*.pptx
+*.docx
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
