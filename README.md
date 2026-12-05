@@ -1,5 +1,7 @@
 # Baya Studio Web
 
+[Русский README](README.ru.md)
+
 ![Version](https://img.shields.io/badge/version-3.0.0-9b72f2) ![Platform](https://img.shields.io/badge/platform-Windows-555) ![License](https://img.shields.io/badge/code-MIT-7e57c2)
 
 **Local AI voice & video presentation studio.** Generate speech, narrated PowerPoint presentations, and MP4 videos on your computer. Baya is the default voice; custom Silero, Piper, and local VOICEVOX voice profiles are supported. No cloud TTS.
